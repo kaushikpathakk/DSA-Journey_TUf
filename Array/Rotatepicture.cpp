@@ -40,3 +40,5 @@ int main() {
     }
     return 0;
 }
+
+// tc is n*2 ans sc is 1
